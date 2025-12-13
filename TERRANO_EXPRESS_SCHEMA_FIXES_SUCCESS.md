@@ -212,14 +212,11 @@ curl http://localhost:3001/api/buses/available | python3 -m json.tool
 ## 🎯 Prochaines Étapes
 
 ### Immédiat (Priorité Haute)
-1. 📌 **Corriger le problème bookings API** (auth.users)
-   - Décider de l'approche (supprimer JOIN ou gérer séparément)
-   - Implémenter la solution choisie
-   - Tester GET /api/bookings
+1. ~~📌 **Corriger le problème bookings API** (auth.users)~~ ✅ **FAIT** - Voir section "Problème #3" ci-dessus
 
 2. 📌 **Retester tous les endpoints de Phase 1** pour vérifier que les corrections n'ont rien cassé
 
-3. 📌 **Continuer tests Phase 2**: Tester les 48 endpoints restants
+3. 📌 **Continuer tests Phase 2**: Tester les 47 endpoints restants
 
 ### Court Terme
 4. 📌 **Standardiser la documentation** des naming conventions
@@ -255,7 +252,7 @@ curl http://localhost:3001/api/buses/available | python3 -m json.tool
 ## 💡 Notes Importantes
 
 ### Points Positifs
-1. ✅ **2/3 corrections réussies** en moins de 30 minutes
+1. ✅ **3/3 corrections réussies** en moins de 30 minutes
 2. ✅ **Pas de régression** sur les autres endpoints
 3. ✅ **Backups créés** pour rollback si nécessaire
 4. ✅ **Naming convention clarifiée** pour éviter futurs problèmes
@@ -277,7 +274,7 @@ curl http://localhost:3001/api/buses/available | python3 -m json.tool
 **Session**: 2025-11-16 14:30-15:30 UTC
 **Outcome**: ✅ **3/3 SCHEMA FIXES RÉUSSIS À 100%**
 **Backend Status**: Opérationnel avec toutes les corrections appliquées
-**Next Task**: Continuer tests Phase 2 (tester les 48 endpoints restants)
+**Next Task**: Continuer tests Phase 2 (tester les 47 endpoints restants)
 
 ---
 
@@ -301,4 +298,4 @@ curl http://localhost:3001/api/buses/available | python3 -m json.tool
 
 ---
 
-🚀 **Le backend Terrano Express est maintenant prêt avec 2/3 des corrections de schéma appliquées !**
+🚀 **Le backend Terrano Express est maintenant prêt avec 3/3 des corrections de schéma appliquées !**
